@@ -1,0 +1,72 @@
+/* ======= Sign in & Sign up ======= */
+
+.sign-container {
+    width: 40%;
+    margin: 100px auto;
+}
+
+.sign-content {
+    background-color: #fff;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.sign-content h2 {
+    margin: 40px 0;
+    padding-top: 20px;
+    text-align: center;
+    color: #3674B5;
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+.sign-content form {
+    padding: 0 10px;
+}
+
+.sign-content form label {
+    display: block;
+    margin: 10px 0 3px;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.sign-content form input {
+    width: 100%;
+    height: 33px;
+    padding-left: 10px;
+    border: 1px solid #999;
+    outline: 0;
+}
+
+.sign-content form input:focus {
+    border: 2px solid #3674B5;
+}
+
+.sign-content form .submit {
+    width: 30%;
+    display: block;
+    margin: 20px auto;
+    border: 0;
+    background-color: #3674B5;
+    color: #e6e6e6;
+    padding: 0;
+    height: 40px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.sign-content form .submit:hover {
+    opacity: 0.9;
+}
+
+.sign-content p {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.sign-content p a {
+    margin-left: 7px;
+    color: #3674B5;
+}

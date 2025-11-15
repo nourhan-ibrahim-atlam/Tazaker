@@ -1,0 +1,38 @@
+/* ======= Events ======= */
+
+.event h2 {
+    font-size: 3rem;
+    margin: 20px 0;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+.item-event {
+    display: flex;
+    margin-bottom: 40px;
+}
+
+.event-details {
+    margin-left: 10px;
+    width: 20%;
+}
+
+.event-details h4 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.event-details div {
+    margin: 7px 0;
+}
+
+.event-details p {
+    margin-bottom: 5px;
+}
+
+.event-details h3 {
+    color: #3674B5;
+    margin-top: 30px;
+    margin-left: 50%;
+    cursor: pointer;
+}
